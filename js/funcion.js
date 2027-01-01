@@ -42,7 +42,7 @@ function ejecutarCodigo() {
 
     function contador() {
         cont1.textContent = cant1 += 1;
-        if (cant1 === 22) {
+        if (cant1 === 23) {
             clearInterval(tiempo1);
         }
     }
